@@ -1,4 +1,3 @@
-
 ---
 title: "MPI-CCOB: Benchmarking MPI Overlap on CPU and GPU Systems"
 collection: publications
