@@ -27,7 +27,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : " "
   location         : "Munich-Germany"
-  employer         : ""
+  #employer         : ""
   # Academic websites
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=VpTeKn4AAAAJ"
   orcid            : "https://orcid.org/0000-0002-4950-4854"
